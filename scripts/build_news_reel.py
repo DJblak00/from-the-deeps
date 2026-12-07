@@ -165,7 +165,7 @@ function render(){
  const needle=q.value.trim().toLowerCase();
  const list=POSTS.filter(p=>(cat==='all'||p.category===cat)&&inRange(p)&&(!needle||(p.headline+' '+(p.sourceName||'')+' '+(p.detail||'')+' '+p.body).toLowerCase().includes(needle)));
  countEl.textContent=list.length+' of '+POSTS.length+' posts';
- if(!list.length){feed.innerHTML='<p class="empty">Nothing in the deep answers that. <a href="#" onclick="document.getElementById(\'q\').value=\'\';render();return false">Clear search</a></p>';return;}
+ if(!list.length){feed.innerHTML='<p class="empty">Nothing in the deep answers that. <a href="#" onclick="document.getElementById(&#39;q&#39;).value=&#39;&#39;;render();return false">Clear search</a></p>';return;}
  let out='', lastDay='';
  for(const p of list){
   const d=dayKey(p.postedAt);
